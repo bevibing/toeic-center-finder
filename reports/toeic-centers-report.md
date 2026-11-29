@@ -1,16 +1,15 @@
 # TOEIC Center Refresh Report
 
 ## Summary
-- Scanned schedules: 30
-- Observed centers: 246
-- CSV centers: 342
+- Scanned schedules: 29
+- Observed centers: 244
+- CSV centers: 345
 - New centers: 0
-- Stale candidates: 96
+- Stale candidates: 101
 - Changed metadata: 0
 - Manual review: 0
 
 ## Scanned Schedules
-- 2026-11-15 (TOE_583)
 - 2026-11-29 (TOE_584)
 - 2026-12-13 (TOE_585)
 - 2026-12-27 (TOE_586)
@@ -49,42 +48,43 @@
 - DUMMY_002 (unknown) | -
 - DUMMY_003 (unknown) | -
 - DUMMY_SINGLE_001 (unknown) | -
-- PBT_006 구룡중 | 서울
 - PBT_042 (unknown) | -
 - PBT_054 등촌고 | 서울
 - PBT_056 (unknown) | -
 - PBT_069 중경고 | 서울
-- PBT_089 구로중 | 서울
+- PBT_070 신림중 | 서울
 - PBT_095 (unknown) | -
 - PBT_112 여명중 | 부산
 - PBT_147 연제중 | 부산
 - PBT_179 (unknown) | -
-- PBT_229 지산중 | 전남광주-광주
+- PBT_282 동래여중 | 부산
 - PBT_292 한강중 | 서울
 - PBT_326 남선중 | 대전
 - PBT_360 (unknown) | -
 - PBT_366 충주여중 | 충청
 - PBT_374 천안공고 | 충청
+- PBT_396 지족중 | 대전
+- PBT_413 완산여고 | 전북
 - PBT_421 광주영천중 | 전남광주-광주
 - PBT_507 창원중앙중 | 경남
 - PBT_529 거창대성고 | 경남
+- PBT_600 수원동성중 | 경기
 - PBT_607 (unknown) | -
-- PBT_613 원천중 | 경기
 - PBT_647 (unknown) | -
 - PBT_655 (unknown) | -
 - PBT_662 (unknown) | -
 - PBT_673 연희중 | 서울
 - PBT_761 (unknown) | -
 - PBT_764 동일공고 | 경기
-- PBT_886 신곡중 | 경기
 - PBT_911 제주중앙여중 | 제주
 - PBT_944 언남고 | 서울
 - PBT_948 (unknown) | -
 - PBT_957 (unknown) | -
 - PBT_965 (unknown) | -
 - PBT_974 (unknown) | -
-- PBT_A12 라온중 | 경기
+- PBT_985 안양공고 | 경기
 - PBT_A42 대전대 인문사회관 | 대전
+- PBT_B06 숭인중 | 서울
 - PBT_B09 창천중 | 서울
 - PBT_B17 약사중 | 울산
 - PBT_B25 강원대 강릉캠 인문관 | 강원
@@ -93,9 +93,10 @@
 - PBT_D13 고양일고 | 경기
 - PBT_D33 성지중 | 대구
 - PBT_D44 (unknown) | -
-- PBT_D82 치평중 | 광주
+- PBT_E28 대가대 취창업관(B1) | 경북
 - PBT_E46 천안상고 | 충청
 - PBT_E56 세명대 학술관 | 충청
+- PBT_E75 원광대 사회과학대학 | 전북
 - PBT_F18 장안대 자아실현관 | 경기
 - PBT_H02 인하공전 3호관 | 인천
 - PBT_H28 강릉영동대학교 제1강의동 | 강원
@@ -113,6 +114,7 @@
 - PBT_M15 (unknown) | -
 - PBT_M20 청림중 | 경기
 - PBT_M50 (unknown) | -
+- PBT_M55 한국전통문화대 E동 | 충청
 - PBT_M60 한국교통대 종합강의관 | 충청
 - PBT_M71 (unknown) | -
 - PBT_M78 청천중 | 인천
@@ -129,18 +131,20 @@
 - PBT_N21 창원문성대 기술관(10호관) | 경남
 - PBT_N26 인천현송중 | 인천
 - PBT_N33 공주영명고 | 충청
+- PBT_N34 광주금구중 | 전남광주-광주
 - PBT_N35 한솔고 | 경기
 - PBT_N50 인하공전 6호관 | 인천
 - PBT_N56 사직중 | 부산
+- PBT_N60 봉화중 | 서울
 - PBT_N63 한국방송통신대 성남시학습관 | 경기
 - PBT_N65 동서울대 8호관 | 경기
 - PBT_N71 인천바이오과학고 | 인천
 - PBT_N80 포천고 | 경기
 - PBT_N82 제주대 아라캠 언어교육원 | 제주
-- PBT_N83 가좌여중 | 인천
 - PBT_N84 경인교대 경기캠 인문사회관 | 경기
 - PBT_N85 월봉중 | 전남광주-광주
 - PBT_N86 대전예술고 | 대전
+- PBT_N87 우석대 교양관 | 전북
 
 ## Changed Metadata
 - None
