@@ -194,6 +194,12 @@
       "bigArea": "울산"
     },
     {
+      "centerCode": "PBT_193",
+      "centerName": "중평중",
+      "address": "서울특별시 노원구 동일로203길 87",
+      "bigArea": "서울"
+    },
+    {
       "centerCode": "PBT_207",
       "centerName": "신명여중",
       "address": "대구광역시 수성구 신천동로 364",
@@ -848,6 +854,12 @@
       "bigArea": "서울"
     },
     {
+      "centerCode": "PBT_978",
+      "centerName": "서울금호중",
+      "address": "서울특별시 중구 청구로 6 (신당동, 금호여자중학교)",
+      "bigArea": "서울"
+    },
+    {
       "centerCode": "PBT_981",
       "centerName": "상계제일중",
       "address": "서울특별시 노원구 덕릉로86길 29-15 (중계동, 상계제일중학교)",
@@ -1096,8 +1108,8 @@
     {
       "centerCode": "PBT_D82",
       "centerName": "치평중",
-      "address": "광주광역시 서구 화정로21번길 5 (쌍촌동, 치평중학교)",
-      "bigArea": "광주"
+      "address": "전남광주통합특별시 서구 화정로21번길 5 (쌍촌동, 치평중학교)",
+      "bigArea": "전남광주-광주"
     },
     {
       "centerCode": "PBT_D86",
@@ -1890,6 +1902,12 @@
       "centerName": "경기영상과학고",
       "address": "경기도 고양시 일산서구 강선로 8 (주엽동, 경기영상과학고등학교)",
       "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_N92",
+      "centerName": "조천중",
+      "address": "제주특별자치도 제주시 조천읍 신북로 31 (조천읍, 조천중학교)",
+      "bigArea": "제주"
     }
   ]
 }

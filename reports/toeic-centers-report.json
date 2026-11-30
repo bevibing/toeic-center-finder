@@ -1,19 +1,15 @@
 {
   "version": 1,
   "summary": {
-    "scannedScheduleCount": 30,
-    "observedCenterCount": 246,
-    "csvCenterCount": 342,
+    "scannedScheduleCount": 29,
+    "observedCenterCount": 244,
+    "csvCenterCount": 345,
     "newCenterCount": 0,
-    "staleCenterCount": 96,
+    "staleCenterCount": 101,
     "changedMetadataCount": 0,
     "manualReviewCount": 0
   },
   "scannedSchedules": [
-    {
-      "examDay": "2026-11-15",
-      "examCode": "TOE_583"
-    },
     {
       "examDay": "2026-11-29",
       "examCode": "TOE_584"
@@ -158,12 +154,6 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_006",
-      "centerName": "구룡중",
-      "address": "서울특별시 강남구 선릉로 103 (개포동, 구룡중학교)",
-      "bigArea": "서울"
-    },
-    {
       "centerCode": "PBT_042",
       "centerName": null,
       "address": null,
@@ -188,9 +178,9 @@
       "bigArea": "서울"
     },
     {
-      "centerCode": "PBT_089",
-      "centerName": "구로중",
-      "address": "서울특별시 구로구 구로중앙로 48 (구로동, 구로중학교)",
+      "centerCode": "PBT_070",
+      "centerName": "신림중",
+      "address": "서울특별시 관악구 신림로 40 (신림동, 서울신림중학교)",
       "bigArea": "서울"
     },
     {
@@ -218,10 +208,10 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_229",
-      "centerName": "지산중",
-      "address": "전남광주통합특별시 북구 양산택지로 130 (본촌동, 지산중학교)",
-      "bigArea": "전남광주-광주"
+      "centerCode": "PBT_282",
+      "centerName": "동래여중",
+      "address": "부산광역시 금정구 체육공원로 20 (구서동, 동래여자중고등학교,부산예술중고등학교) 동래여자중학교",
+      "bigArea": "부산"
     },
     {
       "centerCode": "PBT_292",
@@ -254,6 +244,18 @@
       "bigArea": "충청"
     },
     {
+      "centerCode": "PBT_396",
+      "centerName": "지족중",
+      "address": "대전광역시 유성구 노은동로 193",
+      "bigArea": "대전"
+    },
+    {
+      "centerCode": "PBT_413",
+      "centerName": "완산여고",
+      "address": "전라북도 전주시 완산구 덕적골1길 60",
+      "bigArea": "전북"
+    },
+    {
       "centerCode": "PBT_421",
       "centerName": "광주영천중",
       "address": "전남광주통합특별시 광산구 사암로340번안길 21",
@@ -272,16 +274,16 @@
       "bigArea": "경남"
     },
     {
+      "centerCode": "PBT_600",
+      "centerName": "수원동성중",
+      "address": "경기도 수원시 팔달구 월드컵로 293 (우만동, 동성중학교)",
+      "bigArea": "경기"
+    },
+    {
       "centerCode": "PBT_607",
       "centerName": null,
       "address": null,
       "bigArea": null
-    },
-    {
-      "centerCode": "PBT_613",
-      "centerName": "원천중",
-      "address": "경기도 수원시 영통구 동수원로551번길 38 (원천동, 원천중학교)",
-      "bigArea": "경기"
     },
     {
       "centerCode": "PBT_647",
@@ -317,12 +319,6 @@
       "centerCode": "PBT_764",
       "centerName": "동일공고",
       "address": "경기도 평택시 중앙로 315 (비전동) 동일공업고등학교",
-      "bigArea": "경기"
-    },
-    {
-      "centerCode": "PBT_886",
-      "centerName": "신곡중",
-      "address": "경기도 의정부시 추동로24번길 23 (신곡동, 신곡중학교)",
       "bigArea": "경기"
     },
     {
@@ -362,9 +358,9 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_A12",
-      "centerName": "라온중",
-      "address": "경기도 평택시 경기대로1376번길 38-6 (서정동, 라온고등학교, 라온중학교)",
+      "centerCode": "PBT_985",
+      "centerName": "안양공고",
+      "address": "경기도 안양시 만안구 양화로28번길 69 (안양동, 안양공업고등학교)",
       "bigArea": "경기"
     },
     {
@@ -372,6 +368,12 @@
       "centerName": "대전대 인문사회관",
       "address": "대전광역시 동구 대학로 62",
       "bigArea": "대전"
+    },
+    {
+      "centerCode": "PBT_B06",
+      "centerName": "숭인중",
+      "address": "서울특별시 동대문구 천호대로47길 34 (답십리동, 숭인중학교)",
+      "bigArea": "서울"
     },
     {
       "centerCode": "PBT_B09",
@@ -422,10 +424,10 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_D82",
-      "centerName": "치평중",
-      "address": "광주광역시 서구 화정로21번길 5 (쌍촌동, 치평중학교)",
-      "bigArea": "광주"
+      "centerCode": "PBT_E28",
+      "centerName": "대가대 취창업관(B1)",
+      "address": "경상북도 경산시 하양로 13",
+      "bigArea": "경북"
     },
     {
       "centerCode": "PBT_E46",
@@ -438,6 +440,12 @@
       "centerName": "세명대 학술관",
       "address": "충청북도 제천시 세명로 65",
       "bigArea": "충청"
+    },
+    {
+      "centerCode": "PBT_E75",
+      "centerName": "원광대 사회과학대학",
+      "address": "전라북도 익산시 익산대로 460",
+      "bigArea": "전북"
     },
     {
       "centerCode": "PBT_F18",
@@ -542,6 +550,12 @@
       "bigArea": null
     },
     {
+      "centerCode": "PBT_M55",
+      "centerName": "한국전통문화대 E동",
+      "address": "충청남도 부여군 규암면 백제문로 367 (규암면, 한국전통문화대학교)",
+      "bigArea": "충청"
+    },
+    {
       "centerCode": "PBT_M60",
       "centerName": "한국교통대 종합강의관",
       "address": "충청북도 충주시 대소원면 대학로 50 (대소원면, 한국교통대학교)",
@@ -638,6 +652,12 @@
       "bigArea": "충청"
     },
     {
+      "centerCode": "PBT_N34",
+      "centerName": "광주금구중",
+      "address": "전남광주통합특별시 광산구 목련로153번길 76 (운남동, 금구중학교)",
+      "bigArea": "전남광주-광주"
+    },
+    {
       "centerCode": "PBT_N35",
       "centerName": "한솔고",
       "address": "경기도 성남시 분당구 내정로 70 (정자동, 한솔고등학교)",
@@ -654,6 +674,12 @@
       "centerName": "사직중",
       "address": "부산광역시 동래구 쇠미로51번길 30 (사직동, 사직중학교)",
       "bigArea": "부산"
+    },
+    {
+      "centerCode": "PBT_N60",
+      "centerName": "봉화중",
+      "address": "서울특별시 중랑구 망우로70길 89 (망우동, 봉화중학교)",
+      "bigArea": "서울"
     },
     {
       "centerCode": "PBT_N63",
@@ -686,12 +712,6 @@
       "bigArea": "제주"
     },
     {
-      "centerCode": "PBT_N83",
-      "centerName": "가좌여중",
-      "address": "인천광역시 서해구 서달로 110 (석남동, 가좌여자중학교)",
-      "bigArea": "인천"
-    },
-    {
       "centerCode": "PBT_N84",
       "centerName": "경인교대 경기캠 인문사회관",
       "address": "경기도 안양시 만안구 삼막로 155 (석수동, 경인교육대학교경기캠퍼스) 인문사회관",
@@ -708,6 +728,12 @@
       "centerName": "대전예술고",
       "address": "대전광역시 유성구 월드컵대로308번길 33 (상대동, 대전예술고등학교)",
       "bigArea": "대전"
+    },
+    {
+      "centerCode": "PBT_N87",
+      "centerName": "우석대 교양관",
+      "address": "전북특별자치도 완주군 삼례읍 삼례로 443 (삼례읍, 우석대학교) 우석대 교양관",
+      "bigArea": "전북"
     }
   ],
   "changedMetadata": [],
