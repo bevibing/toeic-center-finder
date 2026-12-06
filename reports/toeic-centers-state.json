@@ -74,6 +74,12 @@
       "bigArea": "서울"
     },
     {
+      "centerCode": "PBT_081",
+      "centerName": "경기고",
+      "address": "서울특별시 강남구 영동대로 643 (삼성동, 경기고등학교)",
+      "bigArea": "서울"
+    },
+    {
       "centerCode": "PBT_087",
       "centerName": "잠실고",
       "address": "서울특별시 송파구 올림픽로33길 71 (신천동, 잠실고등학교)",
@@ -836,6 +842,12 @@
       "bigArea": "서울"
     },
     {
+      "centerCode": "PBT_959",
+      "centerName": "잠실중",
+      "address": "서울특별시 송파구 올림픽로35길 130 (신천동, 잠실중학교)",
+      "bigArea": "서울"
+    },
+    {
       "centerCode": "PBT_967",
       "centerName": "성산중",
       "address": "서울특별시 마포구 성지1길 32-13 (합정동, 성산중학교)",
@@ -1032,6 +1044,12 @@
       "centerName": "문곡고",
       "address": "인천광역시 검단구 청마로 52 (당하동, 문곡고등학교)",
       "bigArea": "인천"
+    },
+    {
+      "centerCode": "PBT_C83",
+      "centerName": "성남테크노과학고",
+      "address": "경기도 성남시 중원구 둔촌대로258번길 7 (하대원동, 성남테크노과학고등학교)",
+      "bigArea": "경기"
     },
     {
       "centerCode": "PBT_D13",
@@ -1466,6 +1484,12 @@
       "bigArea": "경기"
     },
     {
+      "centerCode": "PBT_M18",
+      "centerName": "동국대한의학관",
+      "address": "경상북도 경주시 동대로 123 (석장동, 동국대학교경주캠퍼스) 한의학관",
+      "bigArea": "경북"
+    },
+    {
       "centerCode": "PBT_M20",
       "centerName": "청림중",
       "address": "경기도 화성시 동탄산척로 94 (산척동, 청림중학교)",
@@ -1638,6 +1662,12 @@
       "centerName": "방산고",
       "address": "서울특별시 송파구 오금로27길 18 (방이동, 방산고등학교)",
       "bigArea": "서울"
+    },
+    {
+      "centerCode": "PBT_N13",
+      "centerName": "제주한라대 금호세계교육관B동",
+      "address": "제주특별자치도 제주시 한라대학로 38 (노형동, 제주한라대학교) 금호세계교육관B동",
+      "bigArea": "제주"
     },
     {
       "centerCode": "PBT_N14",
@@ -1902,6 +1932,18 @@
       "centerName": "경기영상과학고",
       "address": "경기도 고양시 일산서구 강선로 8 (주엽동, 경기영상과학고등학교)",
       "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_N89",
+      "centerName": "상인중",
+      "address": "대구광역시 달서구 상인로 34 (상인동, 상인중학교)",
+      "bigArea": "대구"
+    },
+    {
+      "centerCode": "PBT_N91",
+      "centerName": "신송중",
+      "address": "인천광역시 연수구 해돋이로56번길 12 (송도동, 신송중학교)",
+      "bigArea": "인천"
     },
     {
       "centerCode": "PBT_N92",
