@@ -2,10 +2,10 @@
 
 ## Summary
 - Scanned schedules: 29
-- Observed centers: 244
-- CSV centers: 345
+- Observed centers: 259
+- CSV centers: 352
 - New centers: 0
-- Stale candidates: 101
+- Stale candidates: 93
 - Changed metadata: 0
 - Manual review: 0
 
@@ -84,10 +84,7 @@
 - PBT_974 (unknown) | -
 - PBT_985 안양공고 | 경기
 - PBT_A42 대전대 인문사회관 | 대전
-- PBT_B06 숭인중 | 서울
-- PBT_B09 창천중 | 서울
 - PBT_B17 약사중 | 울산
-- PBT_B25 강원대 강릉캠 인문관 | 강원
 - PBT_C54 부명고 | 경기
 - PBT_C58 숙지고 | 경기
 - PBT_D13 고양일고 | 경기
@@ -115,10 +112,8 @@
 - PBT_M20 청림중 | 경기
 - PBT_M50 (unknown) | -
 - PBT_M55 한국전통문화대 E동 | 충청
-- PBT_M60 한국교통대 종합강의관 | 충청
 - PBT_M71 (unknown) | -
 - PBT_M78 청천중 | 인천
-- PBT_M85 중화고 | 서울
 - PBT_M91 동탄목동중 | 경기
 - PBT_M93 제주한라대 금호세계교육관A동 | 제주
 - PBT_M98 창원대 경영대학(21호관) | 경남
@@ -129,9 +124,7 @@
 - PBT_N17 창원대 인문대학 | 경남
 - PBT_N19 (unknown) | -
 - PBT_N21 창원문성대 기술관(10호관) | 경남
-- PBT_N26 인천현송중 | 인천
 - PBT_N33 공주영명고 | 충청
-- PBT_N34 광주금구중 | 전남광주-광주
 - PBT_N35 한솔고 | 경기
 - PBT_N50 인하공전 6호관 | 인천
 - PBT_N56 사직중 | 부산
@@ -143,7 +136,6 @@
 - PBT_N82 제주대 아라캠 언어교육원 | 제주
 - PBT_N84 경인교대 경기캠 인문사회관 | 경기
 - PBT_N85 월봉중 | 전남광주-광주
-- PBT_N86 대전예술고 | 대전
 - PBT_N87 우석대 교양관 | 전북
 
 ## Changed Metadata

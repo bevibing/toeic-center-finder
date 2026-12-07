@@ -2,10 +2,10 @@
   "version": 1,
   "summary": {
     "scannedScheduleCount": 29,
-    "observedCenterCount": 244,
-    "csvCenterCount": 345,
+    "observedCenterCount": 259,
+    "csvCenterCount": 352,
     "newCenterCount": 0,
-    "staleCenterCount": 101,
+    "staleCenterCount": 93,
     "changedMetadataCount": 0,
     "manualReviewCount": 0
   },
@@ -370,28 +370,10 @@
       "bigArea": "대전"
     },
     {
-      "centerCode": "PBT_B06",
-      "centerName": "숭인중",
-      "address": "서울특별시 동대문구 천호대로47길 34 (답십리동, 숭인중학교)",
-      "bigArea": "서울"
-    },
-    {
-      "centerCode": "PBT_B09",
-      "centerName": "창천중",
-      "address": "서울특별시 마포구 백범로1길 56 (노고산동, 창천초등,중학교) 창천중학교",
-      "bigArea": "서울"
-    },
-    {
       "centerCode": "PBT_B17",
       "centerName": "약사중",
       "address": "울산광역시 중구 평산4길 10 (약사동, 약사중학교)",
       "bigArea": "울산"
-    },
-    {
-      "centerCode": "PBT_B25",
-      "centerName": "강원대 강릉캠 인문관",
-      "address": "강원특별자치도 강릉시 죽헌길 7 (지변동, 강원대학교 강릉캠퍼스) 강원대학교 강릉캠퍼스 인문관",
-      "bigArea": "강원"
     },
     {
       "centerCode": "PBT_C54",
@@ -556,12 +538,6 @@
       "bigArea": "충청"
     },
     {
-      "centerCode": "PBT_M60",
-      "centerName": "한국교통대 종합강의관",
-      "address": "충청북도 충주시 대소원면 대학로 50 (대소원면, 한국교통대학교)",
-      "bigArea": "충청"
-    },
-    {
       "centerCode": "PBT_M71",
       "centerName": null,
       "address": null,
@@ -572,12 +548,6 @@
       "centerName": "청천중",
       "address": "인천광역시 부평구 마장로364번길 23 (청천동, 청천중학교)",
       "bigArea": "인천"
-    },
-    {
-      "centerCode": "PBT_M85",
-      "centerName": "중화고",
-      "address": "서울특별시 중랑구 봉화산로27길 62 (중화동, 중화고등학교)",
-      "bigArea": "서울"
     },
     {
       "centerCode": "PBT_M91",
@@ -640,22 +610,10 @@
       "bigArea": "경남"
     },
     {
-      "centerCode": "PBT_N26",
-      "centerName": "인천현송중",
-      "address": "인천광역시 연수구 아카데미로312번길 84 (송도동, 인천현송중학교)",
-      "bigArea": "인천"
-    },
-    {
       "centerCode": "PBT_N33",
       "centerName": "공주영명고",
       "address": "충청남도 공주시 영명학당2길 33 (중동, 공주영명중고등학교)",
       "bigArea": "충청"
-    },
-    {
-      "centerCode": "PBT_N34",
-      "centerName": "광주금구중",
-      "address": "전남광주통합특별시 광산구 목련로153번길 76 (운남동, 금구중학교)",
-      "bigArea": "전남광주-광주"
     },
     {
       "centerCode": "PBT_N35",
@@ -722,12 +680,6 @@
       "centerName": "월봉중",
       "address": "전남광주통합특별시 광산구 산월로 107 (산월동, 월봉중학교)",
       "bigArea": "전남광주-광주"
-    },
-    {
-      "centerCode": "PBT_N86",
-      "centerName": "대전예술고",
-      "address": "대전광역시 유성구 월드컵대로308번길 33 (상대동, 대전예술고등학교)",
-      "bigArea": "대전"
     },
     {
       "centerCode": "PBT_N87",
