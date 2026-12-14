@@ -1,19 +1,15 @@
 {
   "version": 1,
   "summary": {
-    "scannedScheduleCount": 29,
-    "observedCenterCount": 259,
-    "csvCenterCount": 352,
+    "scannedScheduleCount": 28,
+    "observedCenterCount": 247,
+    "csvCenterCount": 353,
     "newCenterCount": 0,
-    "staleCenterCount": 93,
+    "staleCenterCount": 106,
     "changedMetadataCount": 0,
     "manualReviewCount": 0
   },
   "scannedSchedules": [
-    {
-      "examDay": "2026-11-29",
-      "examCode": "TOE_584"
-    },
     {
       "examDay": "2026-12-13",
       "examCode": "TOE_585"
@@ -190,9 +186,15 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_112",
-      "centerName": "여명중",
-      "address": "부산광역시 동래구 여고로52번길 9",
+      "centerCode": "PBT_097",
+      "centerName": "동마중",
+      "address": "서울특별시 성동구 마조로11길 18 (마장동, 동마중학교)",
+      "bigArea": "서울"
+    },
+    {
+      "centerCode": "PBT_103",
+      "centerName": "부산금정중",
+      "address": "부산광역시 금정구 중앙대로 2104 (남산동, 금정중학교) 금정중학교",
       "bigArea": "부산"
     },
     {
@@ -218,6 +220,18 @@
       "centerName": "한강중",
       "address": "서울특별시 용산구 녹사평대로 73 (서빙고동, 한강중학교)",
       "bigArea": "서울"
+    },
+    {
+      "centerCode": "PBT_293",
+      "centerName": "서울전일중",
+      "address": "서울특별시 동대문구 사가정로13길 67 (전농동, 전일중학교)",
+      "bigArea": "서울"
+    },
+    {
+      "centerCode": "PBT_302",
+      "centerName": "갑천중",
+      "address": "대전광역시 서구 월평동로 80",
+      "bigArea": "대전"
     },
     {
       "centerCode": "PBT_326",
@@ -254,12 +268,6 @@
       "centerName": "완산여고",
       "address": "전라북도 전주시 완산구 덕적골1길 60",
       "bigArea": "전북"
-    },
-    {
-      "centerCode": "PBT_421",
-      "centerName": "광주영천중",
-      "address": "전남광주통합특별시 광산구 사암로340번안길 21",
-      "bigArea": "전남광주-광주"
     },
     {
       "centerCode": "PBT_507",
@@ -310,6 +318,12 @@
       "bigArea": "서울"
     },
     {
+      "centerCode": "PBT_688",
+      "centerName": "수원공업고",
+      "address": "경기도 수원시 팔달구 세지로 254 (인계동, 수원공업고등학교)",
+      "bigArea": "경기"
+    },
+    {
       "centerCode": "PBT_761",
       "centerName": null,
       "address": null,
@@ -319,6 +333,24 @@
       "centerCode": "PBT_764",
       "centerName": "동일공고",
       "address": "경기도 평택시 중앙로 315 (비전동) 동일공업고등학교",
+      "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_797",
+      "centerName": "상도중",
+      "address": "경기도 부천시 장말로 159 (상동, 상도중학교)",
+      "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_843",
+      "centerName": "경기스마트고",
+      "address": "경기도 시흥시 정왕천로 404 (정왕동, 경기스마트고등학교)",
+      "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_846",
+      "centerName": "송호중",
+      "address": "경기도 안산시 단원구 광덕3로 240 (고잔동, 송호중학교)",
       "bigArea": "경기"
     },
     {
@@ -376,6 +408,12 @@
       "bigArea": "울산"
     },
     {
+      "centerCode": "PBT_C03",
+      "centerName": "소하고",
+      "address": "경기도 광명시 소하일로 21 (소하동, 소하고등학교)",
+      "bigArea": "경기"
+    },
+    {
       "centerCode": "PBT_C54",
       "centerName": "부명고",
       "address": "경기도 부천시 석천로 127 (중동, 부명고등학교)",
@@ -388,10 +426,28 @@
       "bigArea": "경기"
     },
     {
+      "centerCode": "PBT_C83",
+      "centerName": "성남테크노과학고",
+      "address": "경기도 성남시 중원구 둔촌대로258번길 7 (하대원동, 성남테크노과학고등학교)",
+      "bigArea": "경기"
+    },
+    {
       "centerCode": "PBT_D13",
       "centerName": "고양일고",
       "address": "경기도 고양시 덕양구 읍내로 13 (고양동, 고양일고등학교)",
       "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_D20",
+      "centerName": "부경대 호연관",
+      "address": "부산광역시 남구 용소로 45 (대연동, 부경대학교대연캠퍼스)",
+      "bigArea": "부산"
+    },
+    {
+      "centerCode": "PBT_D31",
+      "centerName": "경암중",
+      "address": "대구광역시 달서구 당산로30길 20 (성당동, 경화여자고등학교, 경암중학교) 경암중학교",
+      "bigArea": "대구"
     },
     {
       "centerCode": "PBT_D33",
@@ -404,6 +460,12 @@
       "centerName": null,
       "address": null,
       "bigArea": null
+    },
+    {
+      "centerCode": "PBT_E22",
+      "centerName": "포항중",
+      "address": "경상북도 포항시 북구 학산로 45 (학산동, 포항중학교)",
+      "bigArea": "경북"
     },
     {
       "centerCode": "PBT_E28",
@@ -434,6 +496,12 @@
       "centerName": "장안대 자아실현관",
       "address": "경기도 화성시 봉담읍 삼천병마로 1182 (봉담읍, 장안대학교 자아실현관)",
       "bigArea": "경기"
+    },
+    {
+      "centerCode": "PBT_F42",
+      "centerName": "정각중",
+      "address": "인천광역시 남동구 구월로 240 (구월동, 정각중학교)",
+      "bigArea": "인천"
     },
     {
       "centerCode": "PBT_H02",
@@ -508,6 +576,12 @@
       "bigArea": "세종"
     },
     {
+      "centerCode": "PBT_M11",
+      "centerName": "늘푸른고",
+      "address": "경기도 성남시 분당구 성남대로407번길 26 (정자동, 늘푸른고등학교)",
+      "bigArea": "경기"
+    },
+    {
       "centerCode": "PBT_M12",
       "centerName": null,
       "address": null,
@@ -520,10 +594,10 @@
       "bigArea": null
     },
     {
-      "centerCode": "PBT_M20",
-      "centerName": "청림중",
-      "address": "경기도 화성시 동탄산척로 94 (산척동, 청림중학교)",
-      "bigArea": "경기"
+      "centerCode": "PBT_M46",
+      "centerName": "광남고",
+      "address": "서울특별시 광진구 아차산로70길 17-16 (광장동, 광남고등학교)",
+      "bigArea": "서울"
     },
     {
       "centerCode": "PBT_M50",
@@ -548,6 +622,12 @@
       "centerName": "청천중",
       "address": "인천광역시 부평구 마장로364번길 23 (청천동, 청천중학교)",
       "bigArea": "인천"
+    },
+    {
+      "centerCode": "PBT_M82",
+      "centerName": "경동대 양주캠 우당관",
+      "address": "경기도 양주시 경동대학로 27 (고암동, 경동대학교양주캠퍼스) 우당관",
+      "bigArea": "경기"
     },
     {
       "centerCode": "PBT_M91",
@@ -638,12 +718,6 @@
       "centerName": "봉화중",
       "address": "서울특별시 중랑구 망우로70길 89 (망우동, 봉화중학교)",
       "bigArea": "서울"
-    },
-    {
-      "centerCode": "PBT_N63",
-      "centerName": "한국방송통신대 성남시학습관",
-      "address": "경기도 성남시 분당구 성남대로 150 (구미동, 한국방송통신대학교 성남시학습관)",
-      "bigArea": "경기"
     },
     {
       "centerCode": "PBT_N65",

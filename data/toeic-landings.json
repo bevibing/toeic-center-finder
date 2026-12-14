@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T23:46:43.382Z",
+  "generatedAt": "2026-12-14T07:18:48.215Z",
   "source": {
     "name": "한국TOEIC위원회 시험접수",
     "url": "https://exam.toeic.co.kr/receipt/examSchList.php"
@@ -11886,6 +11886,11 @@
           "address": "경기도 수원시 팔달구 수원천로392번길 44-60 (매향동, 삼일공고)"
         },
         {
+          "center_code": "PBT_628",
+          "center_name": "남수원중",
+          "address": "경기도 수원시 권선구 권중로 162 (권선동, 남수원중학교)"
+        },
+        {
           "center_code": "PBT_644",
           "center_name": "율전중",
           "address": "경기도 수원시 장안구 덕영대로381번길 59 (율전동, 율전중학교)"
@@ -12011,6 +12016,16 @@
           "address": "경기도 군포시 수리산로 39 (산본동, 수리고등학교)"
         },
         {
+          "center_code": "PBT_N63",
+          "center_name": "한국방송통신대 성남시학습관",
+          "address": "경기도 성남시 분당구 성남대로 150 (구미동, 한국방송통신대학교 성남시학습관)"
+        },
+        {
+          "center_code": "PBT_N64",
+          "center_name": "목암중",
+          "address": "경기도 고양시 덕양구 푸른마을로 65 (고양동, 목암중학교)"
+        },
+        {
           "center_code": "PBT_N69",
           "center_name": "수현중",
           "address": "경기도 화성시 효행구 봉담읍 상리3길 136 (봉담읍, 수현중학교)"
@@ -12036,7 +12051,7 @@
           "address": "경기도 양주시 고읍로35번길 21 (고읍동, 덕현중학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2026-12-27",
@@ -12178,6 +12193,11 @@
       "region": "대전",
       "centers": [
         {
+          "center_code": "PBT_306",
+          "center_name": "충남여중",
+          "address": "대전광역시 중구 동서대로1352번길 33"
+        },
+        {
           "center_code": "PBT_333",
           "center_name": "둔산중",
           "address": "대전광역시 서구 갈마역로25번길 70"
@@ -12203,7 +12223,7 @@
           "address": "대전광역시 유성구 송림로48번길 6-30 (하기동, 대전하기중학교)"
         }
       ],
-      "updatedAt": "2026-11-08T21:30:48.657Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2026-12-27",
@@ -12334,9 +12354,19 @@
           "address": "서울특별시 노원구 노원로 492 (상계동, 온곡중학교)"
         },
         {
+          "center_code": "PBT_683",
+          "center_name": "상경중",
+          "address": "서울특별시 노원구 동일로227길 61 (상계동, 상경중학교)"
+        },
+        {
           "center_code": "PBT_755",
           "center_name": "청량고",
           "address": "서울특별시 동대문구 왕산로 303 (청량리동, 청량고등학교)"
+        },
+        {
+          "center_code": "PBT_781",
+          "center_name": "서울여중",
+          "address": "서울특별시 마포구 백범로25길 34 (염리동) 서울여자중학교"
         },
         {
           "center_code": "PBT_785",
@@ -12487,9 +12517,14 @@
           "center_code": "PBT_N55",
           "center_name": "누원고",
           "address": "서울특별시 도봉구 마들로 849 (도봉동, 누원고등학교)"
+        },
+        {
+          "center_code": "PBT_N61",
+          "center_name": "염경중",
+          "address": "서울특별시 강서구 양천로69길 35 (염창동, 염경중학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2026-12-27",
@@ -12548,6 +12583,11 @@
           "address": "인천광역시 남동구 남동대로 814 (구월동, 구월중학교)"
         },
         {
+          "center_code": "PBT_739",
+          "center_name": "인천중",
+          "address": "인천광역시 연수구 함박뫼로 203 (연수동, 인천중학교)"
+        },
+        {
           "center_code": "PBT_B73",
           "center_name": "인천기계공고",
           "address": "인천광역시 미추홀구 한나루로 545 (주안동, 인천기계공업고등학교)"
@@ -12573,13 +12613,18 @@
           "address": "인천광역시 연수구 아카데미로312번길 84 (송도동, 인천현송중학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2026-12-27",
       "examCode": "TOE_586",
       "region": "전남광주-광주",
       "centers": [
+        {
+          "center_code": "PBT_421",
+          "center_name": "광주영천중",
+          "address": "전남광주통합특별시 광산구 사암로340번안길 21"
+        },
         {
           "center_code": "PBT_452",
           "center_name": "광주금호중",
@@ -12606,7 +12651,7 @@
           "address": "전남광주통합특별시 서구 상무민주로32번길 28 (쌍촌동, 상무고등학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2026-12-27",
@@ -13197,6 +13242,11 @@
           "address": "서울특별시 종로구 사직로 9 (행촌동, 대신중고등학교)"
         },
         {
+          "center_code": "PBT_959",
+          "center_name": "잠실중",
+          "address": "서울특별시 송파구 올림픽로35길 130 (신천동, 잠실중학교)"
+        },
+        {
           "center_code": "PBT_967",
           "center_name": "성산중",
           "address": "서울특별시 마포구 성지1길 32-13 (합정동, 성산중학교)"
@@ -13232,6 +13282,11 @@
           "address": "서울특별시 강남구 압구정로61길 36 (청담동, 청담중학교)"
         },
         {
+          "center_code": "PBT_H49",
+          "center_name": "마곡하늬중",
+          "address": "서울특별시 강서구 마곡서1로 16 (마곡동) 마곡하늬중학교"
+        },
+        {
           "center_code": "PBT_M26",
           "center_name": "방산중",
           "address": "서울특별시 송파구 오금로29길 31 (방이동, 방산중학교)"
@@ -13252,7 +13307,7 @@
           "address": "서울특별시 도봉구 마들로 849 (도봉동, 누원고등학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2027-01-16",
@@ -13562,11 +13617,6 @@
           "address": "경기도 고양시 덕양구 신원2로 6 (신원동, 신원중학교)"
         },
         {
-          "center_code": "PBT_C83",
-          "center_name": "성남테크노과학고",
-          "address": "경기도 성남시 중원구 둔촌대로258번길 7 (하대원동, 성남테크노과학고등학교)"
-        },
-        {
           "center_code": "PBT_H79",
           "center_name": "경기경영고",
           "address": "경기도 부천시 심곡로 100 (심곡본동) 경기경영고등학교"
@@ -13575,6 +13625,11 @@
           "center_code": "PBT_H81",
           "center_name": "진접고",
           "address": "경기도 남양주시 진접읍 해밀예당2로 13 (진접읍, 진접고등학교)"
+        },
+        {
+          "center_code": "PBT_M20",
+          "center_name": "청림중",
+          "address": "경기도 화성시 동탄산척로 94 (산척동, 청림중학교)"
         },
         {
           "center_code": "PBT_M29",
@@ -13627,7 +13682,131 @@
           "address": "경기도 고양시 일산서구 강선로 8 (주엽동, 경기영상과학고등학교)"
         }
       ],
-      "updatedAt": "2026-12-06T23:46:43.382Z"
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "경남",
+      "centers": [
+        {
+          "center_code": "PBT_174",
+          "center_name": "양산중앙중",
+          "address": "경상남도 양산시 양주로 21"
+        },
+        {
+          "center_code": "PBT_501",
+          "center_name": "경남대 고운관",
+          "address": "경상남도 창원시 마산합포구 경남대학로 7"
+        },
+        {
+          "center_code": "PBT_512",
+          "center_name": "경대부중",
+          "address": "경상남도 진주시 가좌길29번길 63 (가좌동, 경상대학교) 사범대학부설중학교"
+        },
+        {
+          "center_code": "PBT_E16",
+          "center_name": "인제대 신어관",
+          "address": "경상남도 김해시 인제로 197"
+        },
+        {
+          "center_code": "PBT_F12",
+          "center_name": "창원공고",
+          "address": "경상남도 창원시 의창구 사화로 410 (팔용동, 창원공업고등학교)"
+        },
+        {
+          "center_code": "PBT_H48",
+          "center_name": "경상대 교양학관(24번건물)",
+          "address": "경상남도 진주시 진주대로 501 (가좌동, 경상대학교) 교양학관(24번건물)"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "경북",
+      "centers": [
+        {
+          "center_code": "PBT_210",
+          "center_name": "구미옥계중",
+          "address": "경상북도 구미시 거양길 18-7 (거의동, 옥계중학교)"
+        },
+        {
+          "center_code": "PBT_225",
+          "center_name": "영남대 천마관",
+          "address": "경상북도 경산시 대학로 280 (대동, 영남대학교) 종합강의동"
+        },
+        {
+          "center_code": "PBT_240",
+          "center_name": "구미여중",
+          "address": "경상북도 구미시 금오산로 162"
+        },
+        {
+          "center_code": "PBT_261",
+          "center_name": "길주중",
+          "address": "경상북도 안동시 경동로 931"
+        },
+        {
+          "center_code": "PBT_265",
+          "center_name": "동국대원효관",
+          "address": "경상북도 경주시 동대로 123 동국대원효관"
+        },
+        {
+          "center_code": "PBT_E34",
+          "center_name": "대가대 교양관(A2)",
+          "address": "경상북도 경산시 하양로 13"
+        },
+        {
+          "center_code": "PBT_N43",
+          "center_name": "포항대 근면관",
+          "address": "경상북도 포항시 북구 흥해읍 포항대학로 7 (흥해읍, 포항대학교) 근면관"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "대구",
+      "centers": [
+        {
+          "center_code": "PBT_235",
+          "center_name": "대구하이텍고",
+          "address": "대구광역시 달서구 학산남로 50"
+        },
+        {
+          "center_code": "PBT_243",
+          "center_name": "경북기계공고",
+          "address": "대구광역시 달서구 월배로 275 (상인동, 경북기계공업고등학교)"
+        },
+        {
+          "center_code": "PBT_D40",
+          "center_name": "대구상원중",
+          "address": "대구광역시 달서구 상인로 117 (상인동, 상원중학교)"
+        },
+        {
+          "center_code": "PBT_H66",
+          "center_name": "영진고",
+          "address": "대구광역시 북구 동북로57길 9 (복현동, 영진고등학교)"
+        },
+        {
+          "center_code": "PBT_M28",
+          "center_name": "YBM센터(대구 동성로)",
+          "address": "대구광역시 중구 동성로1길 15 (동성로3가) 유니온스퀘어 4층 YBM어학원"
+        },
+        {
+          "center_code": "PBT_M76",
+          "center_name": "성명여중",
+          "address": "대구광역시 중구 국채보상로102길 48 (동산동, 성명여중,신명고등학교)"
+        },
+        {
+          "center_code": "PBT_N22",
+          "center_name": "대구남산고",
+          "address": "대구광역시 수성구 신천동로 364 (수성동1가, 신명여중, 남산고등학교)"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2027-01-31",
@@ -13661,6 +13840,54 @@
         }
       ],
       "updatedAt": "2026-12-06T23:46:43.382Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "부산",
+      "centers": [
+        {
+          "center_code": "PBT_108",
+          "center_name": "하단중",
+          "address": "부산광역시 사하구 하신번영로380번길 88"
+        },
+        {
+          "center_code": "PBT_112",
+          "center_name": "여명중",
+          "address": "부산광역시 동래구 여고로52번길 9"
+        },
+        {
+          "center_code": "PBT_121",
+          "center_name": "부산전자공고",
+          "address": "부산광역시 동래구 금강로59번길 51 (온천동, 부산전자공업고등학교)"
+        },
+        {
+          "center_code": "PBT_128",
+          "center_name": "부산공고",
+          "address": "부산광역시 남구 수영로196번길 80"
+        },
+        {
+          "center_code": "PBT_131",
+          "center_name": "유락여중",
+          "address": "부산광역시 동래구 금강로 51"
+        },
+        {
+          "center_code": "PBT_161",
+          "center_name": "부산마케팅고",
+          "address": "부산광역시 부산진구 봉수로 13 (전포동, 부산마케팅고등학교, 덕명여자중학교)"
+        },
+        {
+          "center_code": "PBT_177",
+          "center_name": "신라중",
+          "address": "부산광역시 사상구 백양대로700번길 35-8 (덕포동, 신라중학교)"
+        },
+        {
+          "center_code": "PBT_181",
+          "center_name": "부산하남중",
+          "address": "부산광역시 사하구 하신번영로 206 (하단동, 하남중학교)"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2027-01-31",
@@ -13861,6 +14088,24 @@
     {
       "examDate": "2027-01-31",
       "examCode": "TOE_588",
+      "region": "울산",
+      "centers": [
+        {
+          "center_code": "PBT_115",
+          "center_name": "울산공고",
+          "address": "울산광역시 남구 중앙로204번길 49 (신정동, 울산공업고등학교)"
+        },
+        {
+          "center_code": "PBT_191",
+          "center_name": "울산학성여중",
+          "address": "울산광역시 중구 명정3길 12"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
       "region": "인천",
       "centers": [
         {
@@ -13885,6 +14130,90 @@
         }
       ],
       "updatedAt": "2026-12-06T23:46:43.382Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "전남광주-광주",
+      "centers": [
+        {
+          "center_code": "PBT_429",
+          "center_name": "광주화정중",
+          "address": "전남광주통합특별시 서구 화운로 53"
+        },
+        {
+          "center_code": "PBT_476",
+          "center_name": "광주봉산중(산월동)",
+          "address": "전남광주통합특별시 광산구 산월로 67"
+        },
+        {
+          "center_code": "PBT_D26",
+          "center_name": "신용중",
+          "address": "전남광주통합특별시 북구 첨단연신로133번길 32 (신용동, 신용중학교)"
+        },
+        {
+          "center_code": "PBT_D84",
+          "center_name": "광주동성중",
+          "address": "전남광주통합특별시 남구 서문대로627번길 20 (진월동) 동성중학교"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "전남광주-전남",
+      "centers": [
+        {
+          "center_code": "PBT_405",
+          "center_name": "동신대 동신행정관",
+          "address": "전남광주통합특별시 나주시 건재로 185"
+        },
+        {
+          "center_code": "PBT_F43",
+          "center_name": "전남대(여수) 교양관",
+          "address": "전남광주통합특별시 여수시 대학로 50 (둔덕동, 전남대학교 여수캠퍼스) 교양관"
+        },
+        {
+          "center_code": "PBT_M51",
+          "center_name": "목포해양대 글로벌창의융합관",
+          "address": "전남광주통합특별시 목포시 해양대학로 91 (죽교동, 해양대학교) 목포해양대학교 글로벌창의융합관 3층 국제교류원"
+        },
+        {
+          "center_code": "PBT_N14",
+          "center_name": "순천청암대 청암관",
+          "address": "전남광주통합특별시 순천시 녹색로 1641 (덕월동, 순천청암대학)"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
+    },
+    {
+      "examDate": "2027-01-31",
+      "examCode": "TOE_588",
+      "region": "전북",
+      "centers": [
+        {
+          "center_code": "PBT_465",
+          "center_name": "전일중(전주)",
+          "address": "전라북도 전주시 덕진구 모래내6길 36"
+        },
+        {
+          "center_code": "PBT_473",
+          "center_name": "원광대새천년관",
+          "address": "전라북도 익산시 익산대로33길 23"
+        },
+        {
+          "center_code": "PBT_E63",
+          "center_name": "전주대 진리관",
+          "address": "전라북도 전주시 완산구 천잠로 303"
+        },
+        {
+          "center_code": "PBT_E80",
+          "center_name": "군산대학교 인문대학",
+          "address": "전라북도 군산시 대학로 558"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:18:48.215Z"
     },
     {
       "examDate": "2027-01-31",
