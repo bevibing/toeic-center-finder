@@ -1130,6 +1130,12 @@
       "bigArea": "전남광주-광주"
     },
     {
+      "centerCode": "PBT_D84",
+      "centerName": "광주동성중",
+      "address": "전남광주통합특별시 남구 서문대로627번길 20 (진월동) 동성중학교",
+      "bigArea": "전남광주-광주"
+    },
+    {
       "centerCode": "PBT_D86",
       "centerName": "광주중",
       "address": "전남광주통합특별시 서구 화개중앙로 60 (금호동, 광주중학교)",
